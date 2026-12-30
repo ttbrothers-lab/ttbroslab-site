@@ -4,8 +4,8 @@ GitHub Pages で公開するサイトです。
 
 | ページ | URL |
 | --- | --- |
-| Drops プライバシーポリシー | https://ttbroslab.com/drops/privacy/ |
-| Drops 利用規約 | https://ttbroslab.com/drops/terms/ |
+| Happy Ice Cream プライバシーポリシー | https://ttbroslab.com/drops/privacy/ |
+| Happy Ice Cream 利用規約 | https://ttbroslab.com/drops/terms/ |
 
 ## 公開の手順
 
